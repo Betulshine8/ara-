@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChainGarage</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.1/dist/ethers.umd.min.js"></script>
+</head>
+
+<body>
+
+    <div class="spotlight"></div>
+
+    <header>
+
+        <div class="logo-area">
+            <h1 class="logo">
+                CHAIN<span>GARAGE</span>
+            </h1>
+
+            <p class="subtitle">
+                Vehicle History On Blockchain
+            </p>
+        </div>
+
+        <button id="connectBtn">
+            Connect Wallet
+        </button>
+
+    </header>
+
+    <section class="hero">
+
+        <h2>
+            Premium Vehicle Tracking System
+        </h2>
+
+        <p>
+            Register vehicles, manage maintenance history,
+            accident records and ownership transfers on blockchain.
+        </p>
+
+    </section>
+
+    <section class="stats">
+
+        <div class="stat-card">
+            <h3>Total Vehicles</h3>
+            <span id="vehicleCount">0</span>
+        </div>
+
+        <div class="stat-card">
+            <h3>Maintenance Records</h3>
+            <span id="maintenanceCount">0</span>
+        </div>
+
+        <div class="stat-card">
+            <h3>Accident Records</h3>
+            <span id="accidentCount">0</span>
+        </div>
+
+        <div class="stat-card">
+            <h3>Transfers</h3>
+            <span id="transferCount">0</span>
+        </div>
+
+    </section>
+
+    <section class="forms">
+
+        <div class="glass-card">
+
+            <h2>Register Vehicle</h2>
+
+            <input
+                type="text"
+                id="plate"
+                placeholder="Plate Number">
+
+            <input
+                type="text"
+                id="brand"
+                placeholder="Brand">
+
+            <input
+                type="text"
+                id="model"
+                placeholder="Model">
+
+            <input
+                type="text"
+                id="chassis"
+                placeholder="Chassis Number">
+
+            <button id="registerBtn">
+                Register Vehicle
+            </button>
+
+        </div>
+
+        <div class="glass-card">
+
+            <h2>Add Maintenance</h2>
+
+            <input
+                type="number"
+                id="maintenanceVehicleId"
+                placeholder="Vehicle ID">
+
+            <input
+                type="text"
+                id="maintenanceDescription"
+                placeholder="Maintenance Description">
+
+            <button id="maintenanceBtn">
+                Add Maintenance
+            </button>
+
+        </div>
+
+        <div class="glass-card">
+
+            <h2>Add Accident</h2>
+
+            <input
+                type="number"
+                id="accidentVehicleId"
+                placeholder="Vehicle ID">
+
+            <input
+                type="text"
+                id="accidentDescription"
+                placeholder="Accident Description">
+
+            <button id="accidentBtn">
+                Add Accident
+            </button>
+
+        </div>
+
+        <div class="glass-card">
+
+            <h2>Transfer Ownership</h2>
+
+            <input
+                type="number"
+                id="transferVehicleId"
+                placeholder="Vehicle ID">
+
+            <input
+                type="text"
+                id="newOwner"
+                placeholder="New Owner Address">
+
+            <button id="transferBtn">
+                Transfer Ownership
+            </button>
+
+        </div>
+
+    </section>
+
+    <section class="vehicles-section">
+
+        <div class="section-header">
+
+            <h2>
+                Registered Vehicles
+            </h2>
+
+        </div>
+
+        <div id="vehicleContainer">
+
+        </div>
+
+    </section>
+
+    <section class="timeline-section">
+
+        <h2>
+            Blockchain Activity
+        </h2>
+
+        <div id="timeline">
+
+        </div>
+
+    </section>
+
+    <div id="toast">
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
